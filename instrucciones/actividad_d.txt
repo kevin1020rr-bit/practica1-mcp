@@ -1,0 +1,3 @@
+PENDIENTE: reemplaza este texto por la instruccion que tu mismo disenes
+para el tercer servidor MCP que elijas (por ejemplo, server-memory o
+server-sequential-thinking). Guarda aqui el texto exacto que le diste al agente.
